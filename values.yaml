@@ -137,7 +137,7 @@ argo-cd:
         emptyDir: {}
     initContainers:
       - name: download-tools
-        image: registry.access.redhat.com/ubi8@sha256:c94bc309b197f9fc465052123ead92bf50799ba72055bd040477ded452d87a0d
+        image: registry.access.redhat.com/ubi8@sha256:4d3ec8c2caa9f3ae0fb31926c6d8791158ffb2ff80adb953ab558d6e1405bf0d
         env:
           - name: AVP_VERSION
             # renovate: ds=git-tags repository=https://github.com/argoproj-labs/argocd-vault-plugin
